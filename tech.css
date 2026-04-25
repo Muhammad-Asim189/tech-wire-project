@@ -1,0 +1,513 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#container{
+    width: 100%;
+    height: auto;
+    /* border: 1px solid red; */
+}
+.header{
+    width: 73%;
+    height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* border: 1px solid green; */
+}
+.logo-nav-one{
+    display: flex;
+    gap: 10px;
+    border: none;
+    /* border: 1px solid green; */
+}
+.nav-one{
+    height: auto;
+    display: flex;
+    /* justify-content: baseline; */
+    align-items: center;
+    gap: 20px;
+}
+.logo-text{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    border: none;
+    /* border: 1px solid; */
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: #6c4df6;
+}
+.btn-div{
+    width: 18%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+.subscribe-btn{
+    color: #6c4df6;
+    border: none;
+    font-weight: bold;
+    background-color: white;
+}
+.sign-in-btn{
+    border: none;
+    background-color: white;
+}
+ /* here header are complete */
+
+ /* main are start */
+ .container-div{
+    width: 75%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    /* border: .5px solid blue; */
+ }
+/* section 1 start */
+ .first-image-div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+ }
+ .macos-image{
+    width: 73%;
+    height: 460px;
+    background-image: url(/images/macos\ images.jpg);
+    background-size: 100% 100%;
+    filter: brightness(50%);
+    /* border: .5px solid black; */
+ }
+ .macos-text-div{
+    width: 38%;
+    height: auto;
+    color: white;
+    position: absolute;
+    top: 60%;
+    left: 16%;
+    margin: auto;
+     /* border: 1px solid blue; */
+ }
+ .apple-logo-main-div{
+    width: 24%;
+    height: 460px;
+     /* border: .5px solid black */
+ }
+ .akbarh-div{
+    width: auto;
+    /* height: 25px; */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: rgb(181, 181, 181);
+    /* border: 1px solid black; */
+ }
+ /* macos image left side complete */
+ 
+ /* apple logo text start */
+ .apple-text-div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* align-content: space-between; */
+ }
+ .editors-pick-main-div{
+    width: 100%;
+    height: 290px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    /* border: 1px solid red; */
+ }.editors-main-card-div{
+    width: 70%;
+    height:290px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    /* border: 2px solid blue; */
+ }
+ .editors-cards-heading-div{
+    width: 100%;
+    height: autopx;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid ; */
+
+ }
+ .editors-card-div{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid green; */
+ }
+ .laptop-card{
+    width: 31%;
+    height:200px;
+    /* border: 1px solid red; */
+ }
+ /* .netflix-card{
+    width: 31%;
+    height:200px;
+    border: 1px solid red;
+ }
+ .girls-card{
+    width: 31%;
+    height:200px;
+    border: 1px solid red;
+ } */
+ .editors-pick-images{
+    width: 100%;
+    height: 150px;
+ }
+ /* editors pick right form start */
+ .editors-form-div{
+    width: 28%;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    /* justify-content: space-evenly; */
+    border: .1px solid rgb(193, 193, 193);
+ }
+ .email-div-editors{
+    width: 35px;
+    height: 35px;
+    margin-left: 12px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6c4df6;
+ }
+ .tech-reviews-main-div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid blue; */
+
+ }
+ .tech-reviews-card-main-div{
+    width:70% ;
+    height: auto;
+    /* border: 1px solid red; */
+ }
+ .tech-reviews-heading{
+    display: flex;
+    justify-content: space-between;
+ }
+ .cards-div{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* border: 1px solid red; */
+ }
+ .cards-text-div{
+    width: 47%;
+    height: 690px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    /* border: 1px solid red; */
+ }
+ .tech-reviews-iamges{
+    width: 100%;
+    height: 220px;
+ }
+ .tech-reviews-cards-text{
+   height: 280px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   /* border: 1px solid red; */
+ }
+ .tech-reviews-music-div{
+   width: 28%;
+   height: auto;
+   /* border: 1px solid green; */
+ }
+ .music-text-div{
+   width: 100%;
+   height: 200px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   /* border: 1px solid red; */
+ }
+ .listen-daily-main-div{
+   width: 100%;
+   height: 170px;
+   display: flex;
+   /* justify-content: space-between; */
+   border-radius: 10px;
+   background-color:  #7BC7A4 ;
+   /* border: 1px solid red; */
+ }
+ .listen-daily-text-div{
+   width: 76%;
+   height: 170px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   /* border: 1px solid orange; */
+ }
+ .must-read-main-div{
+   width: 100%;
+   height: 360px;
+   /* border: 1px solid red; */
+ }
+ .must-read-image-div{
+   width: 50%;
+   height: 330px;
+   filter: brightness(50%);
+   /* border: 1px solid green; */
+ }
+ .must-read-text-div{
+   width: 35%;
+   height: 150px;
+   position: absolute;
+   left: 170px;
+   top: 2170px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   /* margin-top: 20px; */
+   /* border: 1px solid blue; */
+ }
+ .must-read-text-div2{
+   width: 35%;
+   height: 150px;
+   position: absolute;
+   left: 640px;
+   top: 2170px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   /* margin-top: 20px; */
+   /* border: 1px solid blue; */
+ }
+
+ /* technology div start */
+
+ .technology-main-div{
+   width: 100%;
+   height: auto;
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+   margin-top: 10px;
+   /* border: 1px solid red; */
+ }
+ .technology-card-div{
+   width: 100%;
+   height: auto;
+   display: flex;
+   justify-content: space-between;
+   /* border: 1px solid green; */
+ }
+ .gadget-main-div{
+   width: 100%;
+   height: 780px;
+   /* border: 1px solid red; */
+ }
+ /* earn 25% div  */
+ .earn-main-div{
+   width: 80%;
+   height: 90px;
+   background-image: url(/images/earn\ 25\ image.jpg);
+   background-image: 100% 100%;
+ }
+
+ /* app section start */
+ .app-main-div{
+   width: 100%;
+   height: 360px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   /* border: 1px solid red; */
+ }
+ .news-letter-div{
+   width: 100%;
+   height: 150px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #8efbdaa3;
+   /* border: 1px solid red; */
+ }
+ .news-letter-sub-div{
+   width: 75%;
+   height: 100px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   /* border: 1px solid blue; */
+ }
+ /* sides button  */
+.buy-now-btn{
+   width: 100px;
+   height: 40px;
+   color: white;
+   position: sticky;
+   left: 100%;
+   top: 30%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: blue;
+   border:none ;
+}
+.fa-cart-shopping{
+   padding-right: 10px;
+   color: white;
+}
+.buy-now-btn2{
+   width: 100px;
+   height: 40px;
+   color: black;
+   position: sticky;
+   left: 100%;
+   top: 38%;
+   /* box-shadow:5px 1px 1px  #333; */
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: white;
+   border: none;
+}
+.fa-palette{
+   padding-right: 10px;
+}
+ /* footer start  */
+    /* Reset and Base Styles for the footer area */
+    .custom-footer-wrapper {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fa; /* Light grey background */
+        color: #333;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .techwire-footer {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px 40px 20px;
+    }
+
+    .footer-main-content {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    /* Brand Section Styling */
+    .brand-col {
+        flex: 1.5;
+    }
+
+    .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .logo-icon {
+        background-color: #6a4ee9; /* Purple accent color */
+        color: white;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        font-size: 24px;
+    }
+
+    .logo-text {
+        font-size: 28px;
+        font-weight: 700;
+        color: #1a1a1a;
+    }
+
+    .social-links {
+        display: flex;
+        gap: 20px;
+    }
+
+    .social-links a {
+        color: #6a4ee9;
+        font-size: 20px;
+        transition: opacity 0.3s;
+    }
+
+    .social-links a:hover {
+        opacity: 0.7;
+    }
+
+    /* Column Headers and Lists */
+    .footer-col h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        color: #1a1a1a;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-col ul li a {
+        text-decoration: none;
+        color: #555;
+        font-size: 15px;
+        transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+        color: #6a4ee9;
+    }
+
+    /* Bottom Copyright Section */
+    .footer-bottom {
+        text-align: center;
+        border-top: 1px solid #e0e0e0;
+        padding-top: 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 14px;
+        color: #777;
+        margin: 0;
+    }
+
+    

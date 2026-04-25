@@ -1,0 +1,334 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#container{
+    width: 100%;
+    height: auto;
+    /* border: 1px solid red; */
+}
+ /* sides button  */
+.buy-now-btn{
+   width: 100px;
+   height: 40px;
+   color: white;
+   position: sticky;
+   left: 100%;
+   top: 30%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: blue;
+   border:none ;
+}
+.fa-cart-shopping{
+   padding-right: 10px;
+   color: white;
+}
+.buy-now-btn2{
+   width: 100px;
+   height: 40px;
+   color: black;
+   position: sticky;
+   left: 100%;
+   top: 38%;
+   /* box-shadow:5px 1px 1px  #333; */
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: white;
+   border: none;
+}
+.fa-palette{
+   padding-right: 10px;
+}
+.header{
+    width: 73%;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* border: 1px solid green; */
+}
+.logo-nav-one{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    height: 30px;
+    border: none;
+    /* border: 1px solid green; */
+}
+.nav-one{
+    height: auto;
+    display: flex;
+    margin-left: 10px;
+    /* justify-content: start; */
+    align-items: center;
+    gap: 20px;
+}
+.logo-text{
+    font-size: 22px;
+    font-weight: bold;
+    padding-bottom: 20px;
+    /* margin-bottom: 10px; */
+    border: none;
+    /* margin-left: 20px; */
+    /* border: 1px solid; */
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: #6c4df6;
+}
+.btn-div{
+    width: 18%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    /* margin-top: 10px; */
+    /* border: 1px solid red; */
+}
+.subscribe-btn{
+    color: #6c4df6;
+    border: none;
+    font-weight: bold;
+    background-color: white;
+}
+.sign-in-btn{
+    border: none;
+    background-color: white;
+}
+/* .main-section{
+    width: 100%;
+    height: 4900px;
+    border: 1px solid red;
+    background-color: #F3F4F6;
+}
+.container-div{
+    width: 72%;
+    height:auto;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid green;
+}
+.left-side-main-div{
+    width: 65%;
+    height: auto;
+    border: 1px solid blue;
+}
+.right-side-main-div{
+    width: 25%;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid blue;
+} */
+
+/* main container start  */
+.main-background-div{
+    width: 100%;
+    height: auto;
+    background-color: rgba(210, 210, 210, 0.226);
+}.main-div{
+    width: 90%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+.left-side-main-div{
+    width: 65%;
+    height: auto;
+    /* border: 1px solid green; */
+}
+.technology-heading-div{
+    width: 45%;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+
+
+.right-side-main-div{
+    width: 25%;
+    height: 1500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* border: 1px solid blue; */
+}
+
+/* news ltter div */
+ .news-letter-div{
+   width: 100%;
+   height: 150px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #8efbdaa3;
+   /* border: 1px solid red; */
+ }
+ .news-letter-sub-div{
+   width: 75%;
+   height: 100px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   /* border: 1px solid blue; */
+ }
+ /* sides button  */
+.buy-now-btn{
+   width: 100px;
+   height: 40px;
+   color: white;
+   position: sticky;
+   left: 100%;
+   top: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: blue;
+   border:none ;
+}
+.fa-cart-shopping{
+   padding-right: 10px;
+   color: white;
+}
+.buy-now-btn2{
+   width: 100px;
+   height: 40px;
+   color: black;
+   position: sticky;
+   left: 100%;
+   top: 58%;
+   /* box-shadow:5px 1px 1px  #333; */
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   background-color: white;
+   border: none;
+}
+
+/* footer start  */
+    /* Reset and Base Styles for the footer area */
+    .custom-footer-wrapper {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fa; /* Light grey background */
+        color: #333;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .techwire-footer {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px 40px 20px;
+    }
+
+    .footer-main-content {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    /* Brand Section Styling */
+    .brand-col {
+        flex: 1.5;
+    }
+
+    .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .logo-icon {
+        background-color: #6a4ee9; /* Purple accent color */
+        color: white;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        font-size: 24px;
+    }
+
+    .logo-text {
+        font-size: 28px;
+        font-weight: 700;
+        color: #1a1a1a;
+    }
+
+    .social-links {
+        display: flex;
+        gap: 20px;
+    }
+
+    .social-links a {
+        color: #6a4ee9;
+        font-size: 20px;
+        transition: opacity 0.3s;
+    }
+
+    .social-links a:hover {
+        opacity: 0.7;
+    }
+
+    /* Column Headers and Lists */
+    .footer-col h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        color: #1a1a1a;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-col ul li a {
+        text-decoration: none;
+        color: #555;
+        font-size: 15px;
+        transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+        color: #6a4ee9;
+    }
+
+    /* Bottom Copyright Section */
+    .footer-bottom {
+        text-align: center;
+        border-top: 1px solid #e0e0e0;
+        padding-top: 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 14px;
+        color: #777;
+        margin: 0;
+    }
+
